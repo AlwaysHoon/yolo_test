@@ -1,0 +1,42 @@
+
+
+# Virtual environment
+.venv/
+venv/
+
+# IDE
+.vscode/
+.idea/
+
+
+# Python
+__pycache__/
+*.py[cod]
+
+
+#Dataset
+dataset/
+
+# yolo_copy
+ultralytics_copy/
+
+# Training outputs
+logs/
+runs/
+wandb/
+
+# Model checkpoints
+checkpoints/
+weights/
+*.pth
+*.pt
+*.ckpt
+
+# Environment / secrets
+.env
+
+# OS
+.DS_Store
+Thumbs.db
+
+

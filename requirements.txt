@@ -1,0 +1,66 @@
+# ==================================================
+# Drone Vision & Monitoring System
+# Python 3.12 / RTX 5050 Laptop 8GB
+# Conda environment: drone
+# ==================================================
+
+# Deep Learning
+# Install torch and torchvision separately (CUDA 13.2)
+ultralytics>=8.4.0,<9.0
+
+# Computer Vision
+opencv-python
+pillow
+
+# Data Processing
+numpy
+pandas
+scipy
+scikit-learn
+pyarrow
+
+# Data Visualization
+matplotlib
+seaborn
+plotly
+
+# Model Evaluation
+pycocotools
+
+# Object Tracking
+lapx
+
+# Multimodal AI - CLIP
+transformers
+open-clip-torch
+huggingface-hub
+safetensors
+
+# Backend
+fastapi
+uvicorn[standard]
+websockets
+python-multipart
+jinja2
+pydantic
+pydantic-settings
+
+# Oracle Database
+oracledb
+python-dotenv
+
+# Network
+requests
+httpx
+
+# System Monitoring
+psutil
+nvidia-ml-py
+
+# Development & Testing
+tqdm
+pyyaml
+pytest
+pytest-cov
+rich
+ruff
